@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-labelledby="title desc">
+<title id="title">AI Training & Data Labeling</title><desc id="desc">A modern abstract digital illustration representing ai training & data labeling.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#24423d"/><stop offset="1" stop-color="#171d19"/></linearGradient><radialGradient id="glow"><stop stop-color="#a5e8dc" stop-opacity=".32"/><stop offset="1" stop-color="#a5e8dc" stop-opacity="0"/></radialGradient></defs>
+<rect width="640" height="300" rx="24" fill="url(#g)"/><circle cx="490" cy="72" r="185" fill="url(#glow)"/><circle cx="490" cy="72" r="130" fill="none" stroke="#a5e8dc" stroke-opacity=".12"/><circle cx="490" cy="72" r="90" fill="none" stroke="#a5e8dc" stroke-opacity=".16"/>
+<path d="M0 242 Q160 205 310 260 T640 210 V300 H0Z" fill="#a5e8dc" opacity=".05"/>
+<g transform="translate(385 45)"><rect x="0" y="0" width="178" height="178" rx="38" fill="#a5e8dc" fill-opacity=".13" stroke="#a5e8dc" stroke-opacity=".34"/><circle cx="89" cy="89" r="61" fill="#a5e8dc" fill-opacity=".14"/><text x="89" y="112" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="42" font-weight="800" fill="#a5e8dc">AI</text></g>
+<g fill="#a5e8dc" opacity=".5"><circle cx="320" cy="54" r="4"/><circle cx="344" cy="75" r="2.5"/><circle cx="360" cy="35" r="3"/><circle cx="570" cy="250" r="4"/></g>
+<rect x="36" y="35" width="72" height="7" rx="4" fill="#a5e8dc" opacity=".55"/><rect x="36" y="52" width="46" height="5" rx="3" fill="#fff" opacity=".17"/>
+<text x="36" y="210" fill="#f4f7f1" font-family="Manrope,Arial,sans-serif" font-size="24" font-weight="700">AI Training & Data Labeling</text>
+<text x="36" y="238" fill="#a7b2a3" font-family="Manrope,Arial,sans-serif" font-size="13">Discover · Participate · Earn</text>
+<path d="M36 264h130" stroke="#a5e8dc" stroke-opacity=".35" stroke-width="2" stroke-linecap="round"/>
+</svg>
