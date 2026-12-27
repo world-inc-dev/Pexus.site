@@ -84,7 +84,7 @@ const names=["Olivia P.","Emma L.","Rosanne D.","Daniel K.","Sarah M."],messages
         if(streak){streak.classList.toggle("claimed",active);streak.querySelector("span").textContent=active?"Bonus claimed in preview":"7 day streak complete";streak.querySelector("em").textContent=active?"✓":"7";}
         action.textContent=active?"Claimed ✓":"Claim Bonus";
       }else if(title.includes("Wheel Spin")){
-        if(wheel){wheel.classList.toggle("is-spinning",active);wheel.querySelector("b").textContent=active?"WIN":"SPIN";}
+        if(wheel){wheel.classList.toggle("is-spinning",active);wheel.querySelector("span").textContent=active?"WIN":"SPIN";}
         action.textContent=active?"Try Again":"Spin Now";
       }else if(title.includes("Paid Trivia")){
         action.textContent=active?"Answered ✓":"Play Trivia";
@@ -105,7 +105,7 @@ const names=["Olivia P.","Emma L.","Rosanne D.","Daniel K.","Sarah M."],messages
       if(progress)progress.classList.toggle("active",active);
     });
     if(music)music.addEventListener("click",()=>{music.classList.toggle("playing");if(action)action.textContent=music.classList.contains("playing")?"Pause":"Listen Now";});
-    if(wheel)wheel.addEventListener("click",()=>{wheel.classList.toggle("is-spinning");wheel.querySelector("b").textContent=wheel.classList.contains("is-spinning")?"WIN":"SPIN";if(action)action.textContent=wheel.classList.contains("is-spinning")?"Spin Again":"Spin Now";});
+    if(wheel)wheel.addEventListener("click",()=>{wheel.classList.toggle("is-spinning");wheel.querySelector("span").textContent=wheel.classList.contains("is-spinning")?"WIN":"SPIN";if(action)action.textContent=wheel.classList.contains("is-spinning")?"Spin Again":"Spin Now";});
   });
 })();
 
