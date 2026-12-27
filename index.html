@@ -44,17 +44,17 @@ footer{background:#071633;color:#cbd8ee;padding:40px 22px;line-height:2;text-ali
 <script>
 const link="/signup";
 const members=[
-["Kyle","United Kingdom","https://api.dicebear.com/9.x/adventurer/svg?seed=Kyle","Start a conversation with Kyle"],
-["Oliver","Germany","https://api.dicebear.com/9.x/adventurer/svg?seed=Oliver","Say hello to Oliver"],
-["Sophie","France","https://api.dicebear.com/9.x/adventurer/svg?seed=Sophie","Connect with Sophie"],
-["Lucas","Netherlands","https://api.dicebear.com/9.x/adventurer/svg?seed=Lucas","Meet Lucas"],
-["Isabella","Italy","https://api.dicebear.com/9.x/adventurer/svg?seed=Isabella","Connect with Isabella"]
+["Kyle","United Kingdom","https://randomuser.me/api/portraits/men/32.jpg","Start a conversation with Kyle"],
+["Oliver","Germany","https://randomuser.me/api/portraits/men/46.jpg","Say hello to Oliver"],
+["Sophie","France","https://randomuser.me/api/portraits/women/44.jpg","Connect with Sophie"],
+["Lucas","Netherlands","https://randomuser.me/api/portraits/men/75.jpg","Meet Lucas"],
+["Isabella","Italy","https://randomuser.me/api/portraits/women/68.jpg","Connect with Isabella"]
 ]
 document.getElementById("members").innerHTML=members.map(m=>`
 <div class="member">
   <div class="avatar"><img src="${m[2]}" alt="Illustrated avatar for ${m[0]}" loading="lazy"><i class="dot"></i></div>
   <div><b>${m[0]}</b><br><small>🌍 ${m[1]}</small><span class="chat-hint">${m[3]}</span></div>
-  <span class="status online">Available</span>
+  <span class="status online">Online</span>
 </div>`).join("");
 
 const services=[
