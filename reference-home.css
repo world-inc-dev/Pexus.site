@@ -671,19 +671,20 @@ html, body, #root, .reference-shell {
   }
 }
 
-/* Chat previews enter in sequence, rising from bottom to top */
+/* Every chat message stays visible and gently rises in a repeating sequence */
 .chat-row-live {
-  animation: px-chat-rise 9s ease-in-out infinite both !important;
+  opacity: 1 !important;
+  animation: px-chat-rise-loop 3.6s ease-in-out infinite !important;
+  will-change: transform;
 }
 .chat-row-live:nth-child(3) { animation-delay: 0s !important; }
-.chat-row-live:nth-child(4) { animation-delay: 1.8s !important; }
-.chat-row-live:nth-child(5) { animation-delay: 3.6s !important; }
-.chat-row-live:nth-child(6) { animation-delay: 5.4s !important; }
-.chat-row-live:nth-child(7) { animation-delay: 7.2s !important; }
-@keyframes px-chat-rise {
-  0%, 4% { opacity: 0; transform: translateY(22px); }
-  14%, 72% { opacity: 1; transform: translateY(0); }
-  84%, 100% { opacity: 0; transform: translateY(-22px); }
+.chat-row-live:nth-child(4) { animation-delay: .55s !important; }
+.chat-row-live:nth-child(5) { animation-delay: 1.1s !important; }
+.chat-row-live:nth-child(6) { animation-delay: 1.65s !important; }
+.chat-row-live:nth-child(7) { animation-delay: 2.2s !important; }
+@keyframes px-chat-rise-loop {
+  0%, 100% { opacity: 1; transform: translateY(0); }
+  50% { opacity: 1; transform: translateY(-12px); }
 }
 @media (prefers-reduced-motion: reduce) {
   .chat-row-live {
