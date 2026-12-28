@@ -477,3 +477,19 @@ button { cursor: pointer; }
   .reference-stream .stream-icon svg,
   .reference-stream .ad-icon { animation: none !important; }
 }
+
+
+/* Activity card colors only — preserve existing layout, content and interactions */
+.reference-stream.violet { background: linear-gradient(135deg,#831843,#4a044e); border-color: #831843; }
+.reference-stream.gold { background: linear-gradient(135deg,#713f12,#451a03); border-color: #713f12; }
+.reference-stream.teal { background: linear-gradient(135deg,#155e75,#082f49); border-color: #155e75; }
+.reference-stream.green { background: linear-gradient(135deg,#14532d,#052e16); border-color: #14532d; }
+.reference-stream.pink { background: linear-gradient(135deg,#4c1d95,#2e1065); border-color: #4c1d95; }
+.reference-stream.purple { background: linear-gradient(135deg,#7c2d12,#431407); border-color: #7c2d12; }
+.reference-stream.blue { background: linear-gradient(135deg,#1e3a8a,#172554); border-color: #1e3a8a; }
+.reference-stream .stream-top,
+.reference-stream .stream-title h3,
+.reference-stream .stream-title p { color: #fff; }
+.reference-stream .stream-top,
+.reference-stream .stream-title p { opacity: .82; }
+.reference-stream .stream-icon { background: rgba(255,255,255,.15); color: #fff; }
