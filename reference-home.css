@@ -1206,3 +1206,9 @@ a[href*="pexus.site"] {
   .stream-play-games-earn *, .music-player, .music-bars, .daily-spin-symbol,
   .review, .country { animation: none !important; transition: none !important; }
 }
+
+
+/* Testimonial profile portraits */
+.reviewer-profile { position:relative; z-index:1; display:flex; align-items:center; gap:12px; margin-bottom:11px; }
+.reviewer-profile img { width:48px; height:48px; flex:0 0 48px; object-fit:cover; border:2px solid rgba(74,222,128,.8); border-radius:50%; box-shadow:0 0 0 3px rgba(74,222,128,.12), 0 0 16px rgba(74,222,128,.16); }
+.reviewer-profile h3 { margin:0; }
