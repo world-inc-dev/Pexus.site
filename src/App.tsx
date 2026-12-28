@@ -39,7 +39,7 @@ export default function Home() {
     return () => observer.disconnect();
   }, []);
   const chatNames = ["Olivia P.", "Emma L.", "Rosanne D.", "Daniel K.", "Sarah M."];
-  const visibleChats = chatNames.map((_, i) => chatNames[(i + chatOffset) % chatNames.length]); const profileImages = [import.meta.env.BASE_URL + "avatars/chat-1.svg", import.meta.env.BASE_URL + "avatars/chat-2.svg", import.meta.env.BASE_URL + "avatars/chat-3.svg", import.meta.env.BASE_URL + "avatars/chat-4.svg", import.meta.env.BASE_URL + "avatars/chat-5.svg"];
+  const visibleChats = chatNames.map((_, i) => chatNames[(i + chatOffset) % chatNames.length]); const profileImages = ["https://randomuser.me/api/portraits/women/44.jpg", "https://randomuser.me/api/portraits/men/32.jpg", "https://randomuser.me/api/portraits/women/68.jpg", "https://randomuser.me/api/portraits/men/75.jpg", "https://randomuser.me/api/portraits/women/12.jpg"];
   return <div className="reference-shell" id="top">
     <header className="reference-header"><div className="reference-container header-row"><Logo /><nav className={menuOpen ? "reference-nav open" : "reference-nav"}><a href="#streams" onClick={() => setMenuOpen(false)}>Explore</a><a href="#community" onClick={() => setMenuOpen(false)}>Community</a><a href="#faq" onClick={() => setMenuOpen(false)}>FAQ</a></nav><a className="header-login" href="#register">Login</a><a className="header-start" href="#register">Get Started</a><button className="mobile-menu" onClick={() => setMenuOpen(!menuOpen)} aria-label="Menu">{menuOpen ? "×" : "☰"}</button></div></header>
     <main className="reference-container">
