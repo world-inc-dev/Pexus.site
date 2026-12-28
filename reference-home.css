@@ -303,3 +303,35 @@ button { cursor: pointer; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+
+/* Live status pulse indicators */
+@keyframes px-live-pulse {
+  0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(22,184,121,.38); opacity: 1; }
+  65% { transform: scale(1.12); box-shadow: 0 0 0 7px rgba(22,184,121,0); opacity: .92; }
+  100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(22,184,121,0); opacity: 1; }
+}
+.member-pill i,
+.stream-live i,
+.chat-header-live i,
+.chat-earned i,
+.proof-dot,
+.region-dot {
+  animation: px-live-pulse 1.8s ease-out infinite;
+}
+.chat-tabs b {
+  animation: px-live-text 1.8s ease-in-out infinite;
+}
+@keyframes px-live-text {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .58; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .member-pill i,
+  .stream-live i,
+  .chat-header-live i,
+  .chat-earned i,
+  .proof-dot,
+  .region-dot,
+  .chat-tabs b { animation: none !important; }
+}
