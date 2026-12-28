@@ -218,6 +218,11 @@ button { cursor: pointer; }
 .footer-bottom { display: flex; justify-content: space-between; gap: 15px; padding-top: 17px; border-top: 1px solid #ffffff18; color: #80968a; font-size: 9px; }
 
 /* WhatsApp floating action */
+.telegram-fab, .email-fab { position: fixed; right: 23px; z-index: 60; width: 58px; height: 58px; display: grid; place-items: center; border: 3px solid white; border-radius: 50%; color: white; box-shadow: 0 8px 25px #10271d35; transition: transform .2s, box-shadow .2s; }
+.telegram-fab { bottom: 162px; background: linear-gradient(135deg,#229ED9,#168AC2); }
+.email-fab { bottom: 92px; background: #D44638; }
+.telegram-fab:hover, .email-fab:hover { transform: translateY(-4px) scale(1.04); box-shadow: 0 12px 30px #10271d45; }
+
 .whatsapp-fab { position: fixed; right: 23px; bottom: 22px; z-index: 60; width: 58px; height: 58px; display: grid; place-items: center; border: 3px solid white; border-radius: 50%; color: white; background: #20c76a; box-shadow: 0 8px 25px #10271d35; transition: transform .2s, box-shadow .2s; }
 .whatsapp-fab:hover { transform: translateY(-4px) scale(1.04); box-shadow: 0 12px 30px #10271d45; }
 .whatsapp-fab svg { width: 30px; height: 30px; }
