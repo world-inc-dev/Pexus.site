@@ -498,3 +498,10 @@ html, body, #root {
   min-height: 100vh;
   background: linear-gradient(180deg, #103552 0%, #102F4C 45%, #0E1D3A 100%) !important;
 }
+
+
+/* Extend the page gradient through the full-width lower sections too */
+.regions-section,
+.reference-footer {
+  background: linear-gradient(180deg, #103552 0%, #102F4C 45%, #0E1D3A 100%) !important;
+}
