@@ -957,3 +957,82 @@ a[href*="pexus.site"] {
 @media (prefers-reduced-motion: reduce) {
   .btn, .header-start, .hero-primary, .register-button, a[href*="pexus.site"] { animation: none !important; }
 }
+
+
+/* Live status indicators — brighter green and faster pulse */
+.member-pill i,
+.chat-header-live i {
+  width: 11px !important;
+  height: 11px !important;
+  flex: 0 0 11px;
+  background: #22e66b !important;
+  box-shadow: 0 0 0 0 rgba(34,230,107,.8) !important;
+  animation: pexusLivePulse .65s ease-out infinite !important;
+}
+@keyframes pexusLivePulse {
+  0% { transform: scale(.9); box-shadow: 0 0 0 0 rgba(34,230,107,.75); }
+  65% { transform: scale(1.12); box-shadow: 0 0 0 8px rgba(34,230,107,0); }
+  100% { transform: scale(.9); box-shadow: 0 0 0 0 rgba(34,230,107,0); }
+}
+
+/* Green live dot on every foreigner avatar in the chat lists */
+.chat-row-live {
+  position: relative;
+}
+.chat-row-live::before {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  left: 29px;
+  top: 43px;
+  width: 10px;
+  height: 10px;
+  border: 2px solid #190c2a;
+  border-radius: 50%;
+  background: #22e66b;
+  box-shadow: 0 0 0 2px rgba(34,230,107,.18);
+  animation: pexusLivePulse .65s ease-out infinite;
+}
+.country-row > div {
+  position: relative;
+}
+.country-row > div::after {
+  content: "";
+  position: absolute;
+  top: 29px;
+  right: 1px;
+  width: 9px;
+  height: 9px;
+  border: 2px solid #190c2a;
+  border-radius: 50%;
+  background: #22e66b;
+  animation: pexusLivePulse .65s ease-out infinite;
+}
+
+/* Green Spotify-style chat symbol with a soft live glow */
+.chat-bubble {
+  color: #fff !important;
+  background: #16c765 !important;
+  box-shadow: 0 0 0 0 rgba(34,230,107,.55), 0 0 18px rgba(34,230,107,.32) !important;
+  animation: pexusBubblePulse .9s ease-in-out infinite;
+}
+.chat-bubble svg {
+  color: #fff !important;
+  stroke: #fff !important;
+}
+@keyframes pexusBubblePulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(34,230,107,.5), 0 0 14px rgba(34,230,107,.25); }
+  50% { box-shadow: 0 0 0 7px rgba(34,230,107,0), 0 0 25px rgba(34,230,107,.55); }
+}
+@media (max-width: 480px) {
+  .chat-row-live::before {
+    left: 25px;
+    top: 40px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .member-pill i, .chat-header-live i, .chat-row-live::before,
+  .country-row > div::after, .chat-bubble {
+    animation: none !important;
+  }
+}
