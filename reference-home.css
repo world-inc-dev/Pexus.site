@@ -301,3 +301,88 @@ html,body,#root{min-height:100%;background:linear-gradient(180deg,#103552,#102F4
   .testimonial-card { padding: 19px 17px; }
   .testimonial-card > p { font-size: 11px; }
 }
+
+
+/* Restore the Chat With Foreigners section's original layout and spacing. */
+.chat-section { max-width: 760px !important; }
+.chat-card { overflow: hidden; border-radius: 25px !important; }
+.chat-card-header {
+  display:flex; align-items:center; gap:13px;
+  padding:23px 25px; border-bottom:1px solid #1E4A73;
+}
+.chat-bubble {
+  width:42px; height:42px; flex:0 0 42px;
+  display:grid; place-items:center; border-radius:14px;
+  color:#fff; background:linear-gradient(145deg,#00C853,#087653);
+}
+.chat-kicker { color:#00C853; font-size:8px; font-weight:800; letter-spacing:1.5px; }
+.chat-card-header h2 { margin:4px 0 3px; font-size:19px; letter-spacing:-.5px; }
+.chat-card-header p { margin:0; color:#C7D7E8; font-size:11px; }
+.chat-header-live { display:inline-flex; align-items:center; gap:8px; margin-left:auto; font-size:9px; font-weight:800; }
+.chat-header-live i { width:7px; height:7px; }
+.chat-card-body { padding:18px 25px 20px; }
+.chat-stats { display:flex; justify-content:space-between; align-items:center; color:#C7D7E8; font-size:10px; }
+.chat-stats > span:first-child b { color:#fff; font-size:15px; }
+.chat-tabs { color:#8AA6C1; font-size:8px; font-weight:800; letter-spacing:.5px; }
+.chat-tabs b { color:#00C853; }
+.country-row {
+  display:flex; justify-content:flex-start; gap:17px; overflow:hidden;
+  padding:17px 0 14px; border-bottom:1px solid #1E4A73;
+}
+.country-row > div { min-width:43px; display:flex; flex-direction:column; align-items:center; gap:5px; }
+.country-row img {
+  width:38px; height:38px; border:2px solid #1E4A73;
+  border-radius:50%; object-fit:cover; background:#0F2742;
+}
+.country-row small { color:#C7D7E8; font-size:9px; }
+.chat-row {
+  min-height:67px; display:flex; align-items:center; gap:12px;
+  padding:0; border-bottom:1px solid #1E4A73;
+}
+.chat-photo {
+  width:39px; height:39px; flex:0 0 39px;
+  border-radius:50%; object-fit:cover; background:#0F2742;
+}
+.chat-row > span { min-width:0; display:flex; flex:1; flex-direction:column; gap:4px; text-align:left; }
+.chat-row strong { color:#fff; font-size:11px; }
+.chat-row small {
+  overflow:hidden; color:#C7D7E8; font-size:10px;
+  text-overflow:ellipsis; white-space:nowrap;
+}
+.chat-row > b { color:#00C853; font-size:10px; white-space:nowrap; }
+.chat-row-live { animation:px-chat-in .35s ease both; }
+@keyframes px-chat-in {
+  from { opacity:.45; transform:translateX(7px); }
+  to { opacity:1; transform:translateX(0); }
+}
+.chat-earned {
+  display:flex; align-items:center; justify-content:space-between;
+  padding-top:17px; color:#C7D7E8; font-size:10px;
+}
+.chat-earned > span { display:inline-flex; align-items:center; gap:8px; }
+.chat-earned > span b { color:#00C853; }
+.chat-earned i { width:6px; height:6px; }
+.chat-now {
+  min-height:37px; display:inline-flex; align-items:center; gap:9px;
+  padding:0 14px; border:0; border-radius:9px; color:#fff;
+  background:#00C853; font-size:10px; font-weight:800; transition:.2s;
+}
+.chat-now:hover { background:#00A844; transform:translateY(-1px); }
+.register-band { display:flex; justify-content:center; padding:22px 0 5px; }
+.register-band .register-button { min-width:168px; }
+@media(max-width:700px) {
+  .chat-card { border-radius:18px !important; }
+  .chat-card-header { gap:10px; padding:17px 14px; }
+  .chat-bubble { width:36px; height:36px; flex-basis:36px; }
+  .chat-card-header h2 { font-size:15px; }
+  .chat-card-header p { max-width:210px; font-size:9px; }
+  .chat-header-live { gap:6px; font-size:8px; }
+  .chat-card-body { padding:14px; }
+  .country-row { gap:13px; }
+  .chat-row { gap:9px; min-height:62px; }
+  .chat-photo { width:34px; height:34px; flex-basis:34px; }
+  .chat-row small { max-width:180px; font-size:9px; }
+  .chat-row > b { font-size:9px; }
+  .chat-earned { font-size:9px; }
+  .chat-now { min-height:34px; padding-inline:10px; font-size:9px; }
+}
