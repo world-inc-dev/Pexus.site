@@ -921,3 +921,63 @@ html, body, #root, .reference-shell { background:linear-gradient(180deg,#103552 
 .reference-footer { color:#8AA6C1 !important; background:#08182E !important; }
 .footer-socials a { color:#5AB0FF !important; border-color:#1E4A73 !important; }
 .whatsapp-fab { color:#FFFFFF !important; background:#25D366 !important; }
+
+
+/* Final specificity fix: override the original per-stream color classes. */
+html, body, #root, .reference-shell {
+  background: linear-gradient(180deg,#103552 0%,#102F4C 45%,#0E1D3A 100%) !important;
+  color: #C7D7E8 !important;
+}
+.reference-header, .reference-nav, .reference-nav.open {
+  background: #0B2745 !important;
+  border-color: #1E4A73 !important;
+}
+.chat-card, .reference-stream, .reference-stream.violet,
+.reference-stream.gold, .reference-stream.teal, .reference-stream.green,
+.reference-stream.pink, .reference-stream.purple, .reference-stream.blue,
+.testimonial-card, .reference-faq, .faq-row, .region-grid > div,
+.stream-demo {
+  background: #132E4D !important;
+  border-color: #1E4A73 !important;
+  box-shadow: none !important;
+}
+.stream-demo, .faq-row > p { background: #0F2742 !important; }
+.reference-hero h1, .section-title h2, .regions-section h2,
+.final-cta h2, .chat-card-header h2, .stream-title h3,
+.reviewer b, .chat-row strong, .faq-row > button,
+.region-grid b, .footer-columns b { color: #FFFFFF !important; }
+.reference-hero > p, .section-title > p, .regions-section > p,
+.final-cta > p, .chat-card-header p, .chat-stats, .chat-row small,
+.country-row small, .stream-title p, .demo-head, .demo-meta,
+.testimonial-card > p, .faq-row > p, .region-grid small {
+  color: #C7D7E8 !important;
+}
+.trusted, .joined-row, .stream-top, .chat-tabs, .chat-earned,
+.footer-bottom, .footer-columns a, .footer-contact a {
+  color: #8AA6C1 !important;
+}
+.header-start, .register-button, .hero-primary, .chat-now,
+.final-cta .register-button {
+  color: #FFFFFF !important;
+  background: #00C853 !important;
+  font-weight: 800 !important;
+  box-shadow: none !important;
+}
+.hero-secondary {
+  color: #5AB0FF !important;
+  background: transparent !important;
+  border: 1px solid #5AB0FF !important;
+}
+.stream-icon, .demo-avatar { color: #5AB0FF !important; background: #0F2742 !important; }
+.demo-progress { background: #1E4A73 !important; }
+.demo-progress span { background: linear-gradient(90deg,#00C853,#5AB0FF,#00C853) !important; }
+.demo-meta button, .quiz-options button {
+  color: #5AB0FF !important; background: transparent !important; border: 1px solid #5AB0FF !important;
+}
+.music-player, .music-player.playing, .streak, .streak.claimed {
+  color: #C7D7E8 !important; background: #0F2742 !important; border-color: #1E4A73 !important;
+}
+.wheel { color: #5AB0FF !important; background: #0F2742 !important; border-color: #5AB0FF !important; }
+.regions-section, .final-cta { background: #0B2745 !important; }
+.reference-footer { color: #8AA6C1 !important; background: #08182E !important; }
+.whatsapp-fab { color: #FFFFFF !important; background: #25D366 !important; }
