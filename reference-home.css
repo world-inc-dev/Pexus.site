@@ -1346,3 +1346,35 @@ a[href*="pexus.site"] {
     background:rgba(168,85,247,.16) !important;
   }
 }
+
+
+/* Footer contact buttons: in-place links, not floating controls */
+.footer-contact .footer-contact-btn {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:9px;
+  min-height:42px;
+  padding:0 17px;
+  border-radius:11px;
+  color:#fff !important;
+  font-size:13px !important;
+  font-weight:800;
+  letter-spacing:.1px;
+  box-shadow:0 5px 16px rgba(0,0,0,.2);
+  transition:transform .2s ease,filter .2s ease,box-shadow .2s ease;
+}
+.footer-contact .footer-contact-btn:hover {
+  transform:translateY(-2px);
+  filter:brightness(1.08);
+  box-shadow:0 8px 20px rgba(0,0,0,.25);
+}
+.footer-contact .email-contact-btn {
+  background:linear-gradient(135deg,#EA4335,#C5221F) !important;
+  border:1px solid #F28B82;
+}
+.footer-contact .telegram-contact-btn {
+  background:linear-gradient(135deg,#2AABEE,#168ACB) !important;
+  border:1px solid #69C7F5;
+}
+.footer-contact .footer-contact-btn svg { flex:0 0 auto; }
