@@ -21,7 +21,7 @@ body { margin: 0; background: linear-gradient(180deg, #103552 0%, #102F4C 45%, #
 button, a { font: inherit; }
 a { color: inherit; text-decoration: none; }
 button { cursor: pointer; }
-.reference-shell { min-height: 100vh; overflow: hidden; background: radial-gradient(ellipse at 50% 0%, #eff8f1 0, #fbfcfa 42rem); }
+.reference-shell { min-height: 100vh; overflow: hidden; background: linear-gradient(180deg, #103552 0%, #102F4C 45%, #0E1D3A 100%); }
 .reference-container { width: min(100% - 40px, 1080px); margin-inline: auto; }
 
 /* Header */
