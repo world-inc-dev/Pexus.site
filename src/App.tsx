@@ -14,6 +14,20 @@ const streams = [
   { type: "INCOME STREAM 10", title: "Invite & Earn", color: "gold", icon: <Plus size={18} />, body: "Invite friends and earn when they join and stay active.", value: "Invite", action: "Invite Now", detail: "Referral activity", meta: "467 inviting now" },
 ];
 
+const heroActivities = [
+  { text: "by Watching Videos.", color: "#8060cf" },
+  { text: "by Clicking Ads.", color: "#bd8a27" },
+  { text: "by Playing Trivia.", color: "#159c91" },
+  { text: "by Viewing WhatsApp Statuses.", color: "#16875d" },
+  { text: "by Listening to Music.", color: "#c35c91" },
+  { text: "with Bonus Offers.", color: "#855bc8" },
+  { text: "with Daily Login Bonuses.", color: "#547fc0" },
+  { text: "with Wheel Spin & Win.", color: "#9a62d1" },
+  { text: "by Playing Games.", color: "#159c91" },
+  { text: "by Inviting Friends.", color: "#bd8a27" },
+  { text: "by Chatting Globally.", color: "#16a36b" },
+];
+
 const faqs = ["What is Pexus.site?", "How can I earn on Pexus.site?", "Do I need special skills to get started?", "Can I use Pexus.site from my country?", "How do I get started?", "How do I know which activities are live?", "Is Pexus.site available on mobile phones?", "Where can I get help if I have a problem?"];
 
 function Logo() { return <a className="reference-logo" href="#top"><span className="logo-spark">✦</span><span>Pexus<span>.site</span></span></a>; }
@@ -33,7 +47,7 @@ export default function Home() {
   const [memberCount, setMemberCount] = useState(50203); const [chatCount, setChatCount] = useState(262); const [chatOffset, setChatOffset] = useState(0); const [chatMessageIndex, setChatMessageIndex] = useState(0); const [heroWordIndex, setHeroWordIndex] = useState(0);
   useEffect(() => {
     const timer = window.setInterval(() => { setMemberCount(value => value + 1); setChatCount(value => value + (Math.random() > .46 ? 1 : -1)); setChatOffset(value => (value + 1) % 5); setChatMessageIndex(value => (value + 1) % 10); }, 2800);
-    const wordTimer = window.setInterval(() => setHeroWordIndex(value => (value + 1) % 4), 2400);
+    const wordTimer = window.setInterval(() => setHeroWordIndex(value => (value + 1) % heroActivities.length), 2400);
     return () => { window.clearInterval(timer); window.clearInterval(wordTimer); };
   }, []);
   useEffect(() => {
@@ -53,7 +67,7 @@ export default function Home() {
   return <div className="reference-shell" id="top">
     <header className="reference-header"><div className="reference-container header-row"><Logo /><nav className={menuOpen ? "reference-nav open" : "reference-nav"}><a href="#streams" onClick={() => setMenuOpen(false)}>Explore</a><a href="#community" onClick={() => setMenuOpen(false)}>Community</a><a href="#faq" onClick={() => setMenuOpen(false)}>FAQ</a></nav><a className="header-login" href="https://pexus.site">Login</a><a className="header-start" href="https://pexus.site">Get Started</a><button className="mobile-menu" onClick={() => setMenuOpen(!menuOpen)} aria-label="Menu">{menuOpen ? "×" : "☰"}</button></div></header>
     <main className="reference-container">
-      <section className="reference-hero"><div className="member-pill"><i /> LIVE · {memberCount.toLocaleString()}+ Members Earning Now</div><span className="trusted">TRUSTED <b>★★★</b></span><h1>Earn <em className="hero-word-swap" key={heroWordIndex}>{["More.", "by Watching.", "by Playing Games.", "by Chatting."][heroWordIndex]}</em></h1><p>Welcome to Pexus.site — simple ways to turn spare moments into momentum.</p><div className="hero-buttons"><a className="hero-primary" href="#register">Get Started <ArrowRight size={14} /></a><a className="hero-secondary" href="#streams">Explore Pexus.site</a></div><div className="joined-row"><span className="mini-people"><b>SM</b><b>AK</b><b>DO</b><b>+</b></span><span>Joined by <strong>50K+ earners</strong> worldwide</span></div></section>
+      <section className="reference-hero"><div className="member-pill"><i /> LIVE · {memberCount.toLocaleString()}+ Members Earning Now</div><span className="trusted">TRUSTED <b>★★★</b></span><h1>Earn <em className="hero-word-swap" key={heroWordIndex} style={{ color: heroActivities[heroWordIndex].color }}>{heroActivities[heroWordIndex].text}</em></h1><p>Welcome to Pexus.site — simple ways to turn spare moments into momentum.</p><div className="hero-buttons"><a className="hero-primary" href="#register">Get Started <ArrowRight size={14} /></a><a className="hero-secondary" href="#streams">Explore Pexus.site</a></div><div className="joined-row"><span className="mini-people"><b>SM</b><b>AK</b><b>DO</b><b>+</b></span><span>Joined by <strong>50K+ earners</strong> worldwide</span></div></section>
       <section className="reference-card-section chat-section float-in" id="community"><article className="chat-card"><div className="chat-card-header"><div className="chat-bubble"><Radio size={16} /></div><div><span className="chat-kicker">LIVE GLOBAL CHAT</span><h2>Chat With Foreigners</h2><p>Connect, chat and earn from real conversations.</p></div><span className="chat-header-live"><i /> LIVE</span></div><div className="chat-card-body"><div className="chat-stats"><span><b>{chatCount}</b> people chatting now</span><span className="chat-tabs"><b>● LIVE NOW</b>&nbsp;&nbsp; POPULAR</span></div><div className="country-row">{[["Emma",0],["James",1],["Kwame",2],["Liam",3],["Sarah",4],["Daniel",0]].map(([name, imageIndex]) => <div key={String(name)}><img src={profileImages[Number(imageIndex)]} alt={String(name)} /><small>{String(name)}</small></div>)}</div>{visibleChats.map((name, i) => <div className="chat-row chat-row-live" key={`${name}-${chatOffset}`}><img className="chat-photo" src={profileImages[i]} alt={name} /><span><strong>{name}</strong><small>{chatMessages[name][chatMessageIndex]}</small></span><b>+UGX {i === 0 ? "19,250" : i === 1 ? "15,677" : i === 2 ? "10,780" : "13,950"}</b></div>)}<div className="chat-earned"><span><i /> Live members: <b>{memberCount.toLocaleString()}</b></span><button className="chat-now">Chat Now <ArrowRight size={13} /></button></div></div></article><RegisterBand /></section>
       <section className="reference-card-section float-in" id="streams"><div className="section-title"><span className="tiny-label"><Wallet size={11} /> INCOME STREAMS</span><h2>10 Fun Ways to<br /><em>Make Money.</em></h2><p>No skills needed. Just your time, curiosity, and a little consistency.</p></div>{streams.slice(0, 2).map(stream => <StreamCard key={stream.title} stream={stream} />)}<RegisterBand />{streams.slice(2, 5).map(stream => <StreamCard key={stream.title} stream={stream} />)}<RegisterBand />{streams.slice(5).map(stream => <StreamCard key={stream.title} stream={stream} />)}<RegisterBand /></section>
       <section className="reference-card-section community-proof float-in"><div className="section-title"><span className="tiny-label"><Star size={11} /> REAL COMMUNITY · REAL SUPPORT</span><h2>What Our Community Says</h2><p>People from all over are finding their rhythm and making the most of their time.</p></div><div className="reviews">
