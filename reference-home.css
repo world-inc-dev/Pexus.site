@@ -335,3 +335,80 @@ button { cursor: pointer; }
   .region-dot,
   .chat-tabs b { animation: none !important; }
 }
+
+
+/* Activity motion: progress sweeps continuously from left to right */
+@keyframes px-activity-sweep {
+  0% { transform: translateX(-115%); opacity: .55; }
+  15% { opacity: 1; }
+  85% { opacity: 1; }
+  100% { transform: translateX(320%); opacity: .65; }
+}
+.demo-progress {
+  position: relative;
+  isolation: isolate;
+}
+.demo-progress span {
+  width: 32% !important;
+  transform: translateX(-115%);
+  animation: px-activity-sweep 2.1s ease-in-out infinite;
+  background: linear-gradient(90deg, var(--stream-color,#087b58) 0%, #ffffff 48%, var(--stream-color,#087b58) 100%);
+  box-shadow: 0 0 9px color-mix(in srgb, var(--stream-color,#087b58) 40%, transparent);
+}
+.demo-progress.is-playing span {
+  width: 32% !important;
+  animation-duration: 1.25s;
+}
+.reference-stream .stream-icon {
+  animation: px-activity-icon 2.8s ease-in-out infinite;
+}
+@keyframes px-activity-icon {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-3px); }
+}
+.demo-head strong {
+  animation: px-activity-value 2.4s ease-in-out infinite;
+}
+@keyframes px-activity-value {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .68; }
+}
+.music-bars {
+  display: inline-block;
+  animation: px-music-wave .85s ease-in-out infinite alternate;
+  transform-origin: center;
+}
+@keyframes px-music-wave {
+  from { transform: scaleY(.55); opacity: .7; }
+  to { transform: scaleY(1.12); opacity: 1; }
+}
+.wheel span {
+  animation: px-wheel-turn 3s linear infinite;
+}
+@keyframes px-wheel-turn {
+  to { transform: rotate(360deg); }
+}
+.streak em {
+  animation: px-streak-glow 1.9s ease-in-out infinite;
+}
+@keyframes px-streak-glow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(84,127,192,0); }
+  50% { box-shadow: 0 0 0 5px rgba(84,127,192,.16); }
+}
+.quiz-options button {
+  transition: transform .2s ease, border-color .2s ease, background .2s ease;
+}
+.quiz-options button:hover {
+  transform: translateY(-2px);
+}
+@media (prefers-reduced-motion: reduce) {
+  .demo-progress span,
+  .reference-stream .stream-icon,
+  .demo-head strong,
+  .music-bars,
+  .wheel span,
+  .streak em {
+    animation: none !important;
+    transform: none !important;
+  }
+}
