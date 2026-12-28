@@ -933,3 +933,27 @@ section { text-align:center; }
   .footer-columns { grid-template-columns:1fr 1fr; }
   .whatsapp-fab { right:14px; bottom:14px; width:53px; height:53px; }
 }
+
+
+/* CTA pulse — adapted to the existing React CTA classes */
+.btn,
+.header-start,
+.hero-primary,
+.register-button,
+a[href*="pexus.site"] {
+  animation: ctaPulse 1.6s ease-in-out infinite;
+  will-change: transform, box-shadow;
+}
+@keyframes ctaPulse {
+  0% { transform: scale(1); box-shadow: 0 6px 25px rgba(168,85,247,.45), 0 0 0 0 rgba(217,70,239,.55); }
+  50% { transform: scale(1.035); box-shadow: 0 8px 32px rgba(168,85,247,.65), 0 0 0 12px rgba(217,70,239,0); }
+  100% { transform: scale(1); box-shadow: 0 6px 25px rgba(168,85,247,.45), 0 0 0 0 rgba(217,70,239,0); }
+}
+.btn:active, .header-start:active, .hero-primary:active, .register-button:active {
+  animation: none;
+  transform: scale(.96);
+}
+.btn2 { animation: none !important; }
+@media (prefers-reduced-motion: reduce) {
+  .btn, .header-start, .hero-primary, .register-button, a[href*="pexus.site"] { animation: none !important; }
+}
