@@ -1212,3 +1212,66 @@ a[href*="pexus.site"] {
 .reviewer-profile { position:relative; z-index:1; display:flex; align-items:center; gap:12px; margin-bottom:11px; }
 .reviewer-profile img { width:48px; height:48px; flex:0 0 48px; object-fit:cover; border:2px solid rgba(74,222,128,.8); border-radius:50%; box-shadow:0 0 0 3px rgba(74,222,128,.12), 0 0 16px rgba(74,222,128,.16); }
 .reviewer-profile h3 { margin:0; }
+
+
+/* Typography readability pass — larger platform text, especially live chat */
+.reference-shell { font-size: 15px; }
+.reference-nav a, .header-login, .header-start { font-size: 13px; }
+.reference-hero > p { font-size: 17px; }
+.section-title p, .regions-section > p, .final-cta > p { font-size: 15px; line-height: 1.75; }
+.section-title h2, .regions-section h2, .final-cta h2 { line-height: 1.12; }
+.reference-stream .stream-top,
+.reference-stream .stream-live { font-size: 11px; }
+.reference-stream .stream-title p { font-size: 14px; line-height: 1.65; }
+.reference-stream .demo-head,
+.reference-stream .demo-meta { font-size: 12px; }
+.reference-stream .demo-meta button { font-size: 12px; }
+.reference-faq .faq-row > button > span { font-size: 13px; }
+.reference-faq .faq-row > p { font-size: 13px; line-height: 1.75; }
+.footer-columns a, .footer-columns b, .footer-contact, .footer-bottom { font-size: 12px; }
+
+/* Chat with Foreigners — make every label and message comfortably readable */
+.chat-card-header { gap: 15px; padding: 25px 26px; }
+.chat-bubble { width: 48px; height: 48px; flex-basis: 48px; }
+.chat-kicker { font-size: 10px; letter-spacing: 1.3px; }
+.chat-card-header h2 { font-size: 23px; letter-spacing: -.35px; }
+.chat-card-header p { font-size: 14px; line-height: 1.55; }
+.chat-header-live { font-size: 11px; }
+.chat-card-body { padding: 21px 26px 23px; }
+.chat-stats { font-size: 13px; }
+.chat-stats > span:first-child b { font-size: 18px; }
+.chat-tabs { font-size: 10px; }
+.country-row { gap: 19px; padding: 19px 0 16px; }
+.country-row > div { min-width: 48px; gap: 7px; }
+.country-row img { width: 43px; height: 43px; }
+.country-row small { font-size: 11px; }
+.chat-row { min-height: 76px; gap: 14px; }
+.chat-photo { width: 46px; height: 46px; flex-basis: 46px; }
+.chat-row > span { gap: 5px; }
+.chat-row strong { font-size: 14px; }
+.chat-row small { font-size: 13px; line-height: 1.45; }
+.chat-row > b { font-size: 12px; }
+.chat-earned { padding-top: 19px; font-size: 12px; }
+.chat-now { font-size: 13px; min-height: 40px; padding-inline: 15px; }
+
+@media (max-width: 480px) {
+  .reference-container { width: min(100% - 28px, 1080px); }
+  .chat-card-header { padding: 19px 16px; gap: 11px; }
+  .chat-bubble { width: 43px; height: 43px; flex-basis: 43px; }
+  .chat-card-header h2 { font-size: 20px; }
+  .chat-card-header p { font-size: 12px; }
+  .chat-card-body { padding: 17px 15px 19px; }
+  .chat-stats { font-size: 11px; }
+  .chat-tabs { font-size: 9px; }
+  .country-row { gap: 13px; }
+  .country-row img { width: 40px; height: 40px; }
+  .country-row small { font-size: 10px; }
+  .chat-row { min-height: 73px; gap: 10px; }
+  .chat-photo { width: 41px; height: 41px; flex-basis: 41px; }
+  .chat-row strong { font-size: 13px; }
+  .chat-row small { font-size: 12px; }
+  .chat-row > b { font-size: 10px; }
+  .chat-earned { font-size: 11px; }
+  .chat-now { font-size: 12px; }
+  .reference-stream .stream-title p { font-size: 13px; }
+}
