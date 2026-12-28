@@ -412,3 +412,68 @@ button { cursor: pointer; }
     transform: none !important;
   }
 }
+
+
+/* Small animated accents for every income activity */
+.reference-stream .stream-icon {
+  position: relative;
+  overflow: visible;
+}
+.reference-stream .stream-icon::after {
+  content: "✦";
+  position: absolute;
+  top: -5px;
+  right: -6px;
+  font-size: 10px;
+  line-height: 1;
+  color: currentColor;
+  opacity: .8;
+  transform-origin: center;
+  animation: px-activity-spark 2.4s ease-in-out infinite;
+  pointer-events: none;
+}
+@keyframes px-activity-spark {
+  0%, 100% { transform: translate(0, 1px) rotate(0deg) scale(.72); opacity: .35; }
+  50% { transform: translate(2px, -3px) rotate(35deg) scale(1.08); opacity: .95; }
+}
+.reference-stream.violet .stream-icon svg { animation: px-video-symbol 2.2s ease-in-out infinite; }
+.reference-stream.gold .ad-icon { animation: px-ad-symbol 1.8s ease-in-out infinite; }
+.reference-stream.teal .stream-icon svg { animation: px-trivia-symbol 2.6s ease-in-out infinite; }
+.reference-stream.green .stream-icon svg { animation: px-status-symbol 2s ease-in-out infinite; }
+.reference-stream.pink .stream-icon svg { animation: px-music-symbol 1.5s ease-in-out infinite; }
+.reference-stream.purple .stream-icon svg { animation: px-bonus-symbol 2.1s ease-in-out infinite; }
+.reference-stream.blue .stream-icon svg { animation: px-reward-symbol 2.4s ease-in-out infinite; }
+@keyframes px-video-symbol {
+  0%, 100% { transform: scale(1) rotate(0); }
+  50% { transform: scale(1.1) rotate(-5deg); }
+}
+@keyframes px-ad-symbol {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-2px) scale(1.08); }
+}
+@keyframes px-trivia-symbol {
+  0%, 100% { transform: rotate(0); }
+  25% { transform: rotate(-9deg); }
+  75% { transform: rotate(9deg); }
+}
+@keyframes px-status-symbol {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.12); opacity: .78; }
+}
+@keyframes px-music-symbol {
+  0%, 100% { transform: translateY(1px) rotate(-7deg); }
+  50% { transform: translateY(-2px) rotate(7deg); }
+}
+@keyframes px-bonus-symbol {
+  0%, 100% { transform: rotate(0) scale(1); }
+  50% { transform: rotate(14deg) scale(1.12); }
+}
+@keyframes px-reward-symbol {
+  0%, 100% { transform: translateY(0) rotate(0); }
+  50% { transform: translateY(-2px) rotate(8deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .reference-stream .stream-icon::after,
+  .reference-stream .stream-icon svg,
+  .reference-stream .ad-icon { animation: none !important; }
+}
