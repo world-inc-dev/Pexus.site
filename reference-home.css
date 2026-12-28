@@ -487,3 +487,14 @@ button { cursor: pointer; }
 .reference-stream.pink { background: linear-gradient(135deg,#4c1d95,#2e1065) !important; }
 .reference-stream.purple { background: linear-gradient(135deg,#7c2d12,#431407) !important; }
 .reference-stream.blue { background: linear-gradient(135deg,#581c87,#2e1065) !important; }
+
+
+/* Full landing-page background — supplied dark-blue gradient */
+html, body, #root {
+  min-height: 100%;
+  background: linear-gradient(180deg, #103552 0%, #102F4C 45%, #0E1D3A 100%) !important;
+}
+.reference-shell {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #103552 0%, #102F4C 45%, #0E1D3A 100%) !important;
+}
